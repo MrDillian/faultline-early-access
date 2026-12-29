@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FAULTLINE: nine monsters, one city</title>
+<meta name="description" content="A free kaiju brawler for Windows with a city that really comes apart.">
+<meta property="og:title" content="FAULTLINE"><meta property="og:description" content="Nine monsters. One city. Nothing left standing."><meta property="og:image" content="https://mrdillian.github.io/faultline-early-access/hero.jpg">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#07080a;color:#d9d2cb;font:18px/1.6 "Segoe UI",Roboto,sans-serif}
+h1,h2,h3,.btn{font-family:Oswald,"Roboto Condensed","Arial Narrow",Impact,sans-serif;text-transform:uppercase;letter-spacing:.06em;line-height:1.15}
+header{position:relative;text-align:center}
+header img{display:block;width:100%;height:auto;max-width:1600px;margin:auto;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
+h1{position:absolute;left:-9999px}
+.lead{padding:8px 20px 0;font-size:clamp(20px,3vw,30px);color:#fff}
+.btn{display:inline-block;margin:22px 8px 6px;padding:15px 34px;background:#e2541a;color:#fff;text-decoration:none;font-size:22px;clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%)}
+.btn:hover,.btn:focus{background:#ff6d2a}
+.small{font-size:15px;color:#9a928c}
+section{max-width:1100px;margin:80px auto 0;padding:0 22px}
+h2{color:#fff;font-size:34px;border-bottom:2px solid #e2541a;padding-bottom:8px;margin-bottom:26px}
+figure img{display:block;width:100%;height:auto}figcaption{font-size:15px;color:#9a928c;padding:6px 0 30px}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2px}
+.modes div{background:#121317;border-left:4px solid #e2541a;padding:18px 20px}h3{color:#fff;font-size:21px;margin-bottom:4px}
+.names{display:flex;flex-wrap:wrap;gap:10px 30px;font:30px Oswald,"Arial Narrow",Impact,sans-serif;text-transform:uppercase;color:#f0e4d8;letter-spacing:.08em}
+ol{padding-left:22px}a{color:#ff8a4d}
+footer{max-width:1100px;margin:80px auto 0;padding:30px 22px 50px;border-top:1px solid #222}
+
+html{scroll-behavior:smooth}
+body{background:radial-gradient(900px 500px at 50% 900px,#2a1008,transparent),#07080a}
+header img{animation:breathe 18s ease-in-out infinite alternate}header{overflow:hidden}
+@keyframes breathe{to{transform:scale(1.06)}}
+.btn{box-shadow:0 0 30px #e2541a88;animation:glow 2.4s ease-in-out infinite alternate}@keyframes glow{to{filter:brightness(1.25)}}
+h2{border:0;background:linear-gradient(90deg,#e2541a,#ffb066 30%,transparent 75%) bottom/100% 2px no-repeat}
+video,figure img{border:1px solid #2a2320;box-shadow:0 20px 60px #000c}video{display:block;width:100%;aspect-ratio:16/9}
+#show{position:relative}
+#track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}#track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:3fr 2fr;background:#101014}
+.slide img{width:100%;height:100%;object-fit:cover;border:0;box-shadow:none}
+.slide figcaption{padding:40px 30px;align-self:center;color:#d9d2cb;font-size:19px}.slide h3{font-size:clamp(36px,5vw,62px);color:#ff8a4d}
+.arrow{position:absolute;top:45%;background:#000a;color:#fff;border:1px solid #e2541a;width:46px;height:56px;font-size:20px;cursor:pointer}#prev{left:6px}#next{right:6px}
+#tabs{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+#tabs button{flex:1;background:#121317;color:#bbb;border:0;border-bottom:3px solid #333;padding:10px 8px;font:17px Oswald,"Arial Narrow",Impact,sans-serif;text-transform:uppercase;cursor:pointer}
+#tabs button.on{color:#fff;border-color:#e2541a;background:#2a140c}
+@media(max-width:700px){.slide{grid-template-columns:1fr}.slide figcaption{padding:20px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header><h1>Faultline</h1><img src="hero.jpg" width="1376" height="768" alt="The nine monsters of Faultline above a ruined city in the rain">
+<p class="lead">Nine monsters. One city. Nothing left standing.</p>
+<a class="btn" href="#get">Play it free</a>
+<p class="small">Windows. Early access: still being built.</p></header>
+<section><h2>A city that breaks properly</h2>
+<p style="margin-bottom:26px">Buildings fall the way their supports give in. Knock out the right side, stand on the other, and let a tower finish the fight for you.</p>
+<figure><img src="shot1.jpg" alt="Reaper against Marrow" loading="lazy"><figcaption>Reaper against Marrow</figcaption></figure>
+<figure><img src="shot2.jpg" alt="Wyvern against Gallows" loading="lazy"><figcaption>Wyvern against Gallows</figcaption></figure>
+<figure><img src="shot3.jpg" alt="Tusk against Brine" loading="lazy"><figcaption>Tusk against Brine</figcaption></figure></section>
+<section class="rise"><h2>Choose your monster</h2><div id="show"><div id="track"><figure class="slide"><img src="mon-reaper.jpg" alt="Reaper in the game" loading="lazy"><figcaption><h3>Reaper</h3><p>Executioner. Never flinches in a heavy swing, and feeds on what he cuts.</p><p class="small">Tool: Scorpion hook &middot; Dash: Stalk</p></figcaption></figure><figure class="slide"><img src="mon-rook.jpg" alt="Rook in the game" loading="lazy"><figcaption><h3>Rook</h3><p>Duelist. Waits for your mistake: a perfect guard makes the next blow deadly.</p><p class="small">Tool: Glaive throw &middot; Dash: Wingstep</p></figcaption></figure><figure class="slide"><img src="mon-monarch.jpg" alt="Monarch in the game" loading="lazy"><figcaption><h3>Monarch</h3><p>Tyrant. Keeps you at a distance, is never where you strike.</p><p class="small">Tool: Sunbeam &middot; Dash: Blink</p></figcaption></figure><figure class="slide"><img src="mon-wyvern.jpg" alt="Wyvern in the game" loading="lazy"><figcaption><h3>Wyvern</h3><p>Mother of storms. Lives in the air, strikes and is gone.</p><p class="small">Tool: Fire breath &middot; Dash: Swoop</p></figcaption></figure><figure class="slide"><img src="mon-marrow.jpg" alt="Marrow in the game" loading="lazy"><figcaption><h3>Marrow</h3><p>Frenzied hunter. Fastest hands in the city, every bite keeps bleeding.</p><p class="small">Tool: Web shot &middot; Dash: Pounce</p></figcaption></figure><figure class="slide"><img src="mon-gallows.jpg" alt="Gallows in the game" loading="lazy"><figcaption><h3>Gallows</h3><p>Walking fortress. Slow to arrive, impossible to stop.</p><p class="small">Tool: Fire pots &middot; Dash: Quakestep</p></figcaption></figure><figure class="slide"><img src="mon-brine.jpg" alt="Brine in the game" loading="lazy"><figcaption><h3>Brine</h3><p>Patient drowner. Eight arms, a very long reach, and wounds that close.</p><p class="small">Tool: Ink cloud &middot; Dash: Undertow</p></figcaption></figure><figure class="slide"><img src="mon-lanthorn.jpg" alt="Lanthorn in the game" loading="lazy"><figcaption><h3>Lanthorn</h3><p>Trickster. Follow the lights and you are already swallowed.</p><p class="small">Tool: Hypnotic light &middot; Dash: Dive</p></figcaption></figure><figure class="slide"><img src="mon-tusk.jpg" alt="Tusk in the game" loading="lazy"><figcaption><h3>Tusk</h3><p>Bull and rider. Walls, towers and rivals are all just in the way.</p><p class="small">Tool: Rider's spear &middot; Dash: Charge</p></figcaption></figure></div><button type="button" class="arrow" id="prev" aria-label="Previous monster">&#10094;</button><button type="button" class="arrow" id="next" aria-label="Next monster">&#10095;</button></div><div id="tabs"><button type="button">Reaper</button><button type="button">Rook</button><button type="button">Monarch</button><button type="button">Wyvern</button><button type="button">Marrow</button><button type="button">Gallows</button><button type="button">Brine</button><button type="button">Lanthorn</button><button type="button">Tusk</button></div></section>
+<section class="rise"><h2>Watch a fight</h2><video src="fight.mp4" poster="shot2.jpg" autoplay muted loop playsinline controls></video><p class="small">Wyvern against Reaper, filmed in the game.</p></section>
+<section><h2>Ways to fight</h2><div class="modes">
+<div><h3>The Ladder</h3>Eight rivals, then something bigger.</div>
+<div><h3>Versus</h3>Any two monsters, any night.</div>
+<div><h3>Two players</h3>One PC, split screen. Start far apart and hunt each other.</div>
+<div><h3>Wrecking Yard</h3>Just you and the city.</div></div></section>
+<section id="get"><h2>Download</h2>
+<ol><li>Download these three files into one folder:
+<a href="https://github.com/MrDillian/faultline-early-access/releases/latest/download/Faultline-early-access.zip.part0">part 1 (1.4 GB)</a>,
+<a href="https://github.com/MrDillian/faultline-early-access/releases/latest/download/Faultline-early-access.zip.part1">part 2 (1.2 GB)</a> and
+<a href="https://github.com/MrDillian/faultline-early-access/releases/latest/download/Join-Faultline.bat">Join-Faultline.bat</a>.</li>
+<li>Run Join-Faultline.bat.</li><li>Unzip the zip it makes and run Faultline.exe. If Windows warns about an unknown publisher: More info, then Run anyway.</li></ol>
+<p style="margin-top:20px"><b>Already playing?</b> Put <a href="https://github.com/MrDillian/faultline-early-access/releases/latest/download/Update-Faultline.bat">Update-Faultline.bat</a> in your game folder and run it.</p>
+<p class="small" style="margin-top:20px">Needs Windows 10 or 11 (64-bit), a DirectX 12 graphics card with 6 GB or more, 16 GB memory and about 10 GB free while installing.</p></section>
+<footer><p>Something broke? <a href="https://github.com/MrDillian/faultline-early-access/issues">Tell me here</a>: which monster, what you did, and your graphics card.</p>
+<p class="small">Monsters drawn by a friend. Made with Unreal Engine and with help from AI tools.</p></footer>
+<script>
+const track=document.getElementById('track'),tabs=[...document.querySelectorAll('#tabs button')];let at=0,held=false;
+function go(n){at=(n+tabs.length)%tabs.length;track.scrollTo({left:at*track.clientWidth,behavior:'smooth'})}
+function mark(n){tabs.forEach((t,i)=>t.classList.toggle('on',i===n))}
+track.addEventListener('scroll',()=>{at=Math.round(track.scrollLeft/track.clientWidth);mark(at)});
+prev.onclick=()=>{held=true;go(at-1)};next.onclick=()=>{held=true;go(at+1)};
+tabs.forEach((t,i)=>t.onclick=()=>{held=true;go(i)});mark(0);
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{if(!held&&!document.getElementById('show').matches(':hover'))go(at+1)},4500);
+</script></body></html>
